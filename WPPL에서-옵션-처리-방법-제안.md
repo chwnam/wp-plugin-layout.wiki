@@ -23,7 +23,9 @@ public function get_objects() : array {
 ### 핸들러에서 WPPL_Meta() 클래스 획득
 WPPL_Option 생성자의 마지막 파라미터는 앨리어스(alias)로, 핸들러에서 쉽게 WPPL_Option 클래스로 접근하도록 하게 합니다. 이를 통해, 다음처럼 옵션 클래스를 획득할 수 있겠습니다.
 
+```php
 $foo = wppl()->handler->option->foo;
 $option_value = $foo->get();
+```
 
 옵션 핸들러에서 존재하지 않는 앨리어스에 접근할 때는 BadMethodCallException() 이 발생합니다. option->foo는 매직 메서드 __get()에 의해 생성됩니다.
