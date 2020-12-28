@@ -1,7 +1,7 @@
 WP Plugin Layout
 
 ## 읽어보세요
-* [플러그인 사용해 보기](* [플러그인 사용해 보기](https://github.com/chwnam/wp-plugin-layout/wiki/플러그인-사용해-보기)
+* [플러그인 사용해 보기](https://github.com/chwnam/wp-plugin-layout/wiki/플러그인-사용해-보기)
 
 
 ## 업데이트 제안
