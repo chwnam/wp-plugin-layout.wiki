@@ -5,3 +5,4 @@ Welcome to the wp-plugin-layout wiki!
 * ~[옵션 필드 처리 방법 제안](https://github.com/chwnam/wp-plugin-layout/wiki/옵션-필드-처리-방법-제안).~
 * 세팅 관련 API 추가.
 * README.md 에 최초 셋업 방법 노트.
+* 베이스 코드와 유저 코드 분리 방안.
