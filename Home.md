@@ -1,4 +1,8 @@
-Welcome to the wp-plugin-layout wiki!
+WP Plugin Layout
+
+## 읽어보세요
+* [플러그인 사용해 보기](https://github.com/chwnam/wp-plugin-layout/wiki/플러그인-사용해-보기.md)
+
 
 ## 업데이트 제안
 * ~[메타 핸들러 방식으로 메타 필드 처리](https://github.com/chwnam/wp-plugin-layout/wiki/메타-필드-제안).~
